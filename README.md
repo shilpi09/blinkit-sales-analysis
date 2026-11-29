@@ -360,13 +360,13 @@ blinkit-sales-analysis/
 
 <div align="center">
 
-**Your Name**
+**Shilpi Kumari**
 
 <a href="https://github.com/shilpi09">
-  <img src="https://img.shields.io/badge/GitHub-shilpi09-181717?style=for-the-badge&logo=github" alt="GitHub">
+  <img src="https://img.shields.io/badge/GitHub-shilpi09-181717?style=for-the-badge&logo=github" alt="shilpi09">
 </a>
 <a href="https://linkedin.com/in/your-profile">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="https://www.linkedin.com/in/shilpi-kumari-760259358?">
 </a>
 
 </div>
